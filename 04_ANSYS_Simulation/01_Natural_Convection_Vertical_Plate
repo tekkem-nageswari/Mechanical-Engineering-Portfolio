@@ -1,0 +1,17 @@
+ Natural Convection Over a Vertical Plate
+
+Software: ANSYS Fluent
+
+Objective
+To study natural convection heat transfer from a heated vertical plate to the surrounding fluid.
+
+ Experiment Description
+This CFD experiment focuses on the movement of surrounding fluid caused by temperature differences near a vertical plate. When the plate is heated, the nearby fluid becomes warmer, less dense and rises due to buoyancy effects. Cooler fluid moves towards the plate, creating natural convection.
+
+Learning Outcomes
+- Understanding the basic concept of natural convection.
+- Learning how temperature differences cause fluid movement.
+- Understanding heat transfer from a vertical surface.
+- Gaining practical exposure to CFD simulation using ANSYS.
+
+Area: Computational Fluid Dynamics (CFD)
