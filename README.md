@@ -1,4 +1,4 @@
-# Mechanical-Engineering-Portfolio
+Mechanical-Engineering-Portfolio
 
 Tekkem Nageswari
 Mechanical Engineering Student | CAD Design | Simulation | Industrial Robotics
@@ -31,6 +31,6 @@ Robot modelling and simulation using Siemens ROBCAD.
 
 Education
 
-B.E. Mechanical Engineering
+B.Tech. Mechanical Engineering
 Andhra University College of Engineering for Women, Visakhapatnam
 2024–2027 (Pursuing)
