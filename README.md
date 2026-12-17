@@ -25,9 +25,6 @@ Engineering drawings and 3D modelling using AutoCAD, CATIA and Siemens NX.
 
 Simulation studies and analysis using ANSYS.
 
-3. Industrial Robotics
-
-Robot modelling and simulation using Siemens ROBCAD.
 
 Education
 
